@@ -16,7 +16,7 @@ const projects = [
       "On a public A/B dataset (294.5K records), removed 3,893 group/page mismatches and flagged 1,895 users with conflicting group labels. Verified no SRM (p = 0.99).",
       "Ran a two-proportion Z-test: −0.16 pp lift, 95% CI [−0.39, +0.08], p = 0.19 in SciPy/Statsmodels. Power analysis: ~17.2K users per group to detect +1 pp. Recommended holding rollout."
     ],
-    github: "https://github.com/Hemanthrouth26"
+    github: "https://github.com/Hemanthrouth26/ecommerce-funnel-ab-test"
   },
   {
     title: "Retail Sales Analysis Dashboard",
@@ -31,7 +31,7 @@ const projects = [
       "Found West as the top region and California as the top profit state.",
       "Identified Furniture as the weak spot (~2.5% margin), linked to heavier discounting, and recommended a discount-policy review."
     ],
-    github: "https://github.com/Hemanthrouth26"
+    github: "https://github.com/Hemanthrouth26/Retail-Sales-Analysis-Dashboard"
   },
   {
     title: "Time-Frequency Based Suspicious Activity Detection (AML)",
@@ -45,7 +45,7 @@ const projects = [
       "Re-tested over 20 train/test splits with matched baselines: FFT features gave no lift (94.9% vs 99.3% macro F1 on raw features).",
       "The re-test exposed a mis-tuned baseline in the original comparison."
     ],
-    github: "https://github.com/Hemanthrouth26"
+    github: "https://github.com/Hemanthrouth26/A-Time-Frequency-Based-Suspicious-Activity-Detection-for-Anti-Money-Laundering"
   },
   {
     title: "Restaurant Ratings Analysis",
@@ -59,7 +59,7 @@ const projects = [
       "The table-booking rating gap shrank from 0.88 to 0.17 points after excluding unrated restaurants.",
       "Compared three regression models for rating prediction; Random Forest performed best (R² 0.54, MAE 0.28 on a 20% test set)."
     ],
-    github: "https://github.com/Hemanthrouth26"
+    github: "https://github.com/Hemanthrouth26/cognifyz-data-science-internship"
   },
   {
     title: "Shipment Delivery-Time Prediction",
@@ -73,7 +73,7 @@ const projects = [
       "Built visual performance reports on transit efficiency.",
       "Trained a Random Forest Regressor (Scikit-learn) to predict delivery times with a 0.48-day MAE, evaluated via RMSE and R²."
     ],
-    github: "https://github.com/Hemanthrouth26"
+    github: "https://github.com/Hemanthrouth26/Logistics-Data-Analysis"
   },
   {
     title: "AI Climate Risk Assistant",
@@ -87,7 +87,7 @@ const projects = [
       "Surfaced sustainability metrics aligned with the UN Sustainable Development Goals.",
       "Built during the AI for Sustainability virtual internship (1M1B, AICTE, IBM SkillsBuild)."
     ],
-    github: "https://github.com/Hemanthrouth26"
+    github: "https://github.com/Hemanthrouth26/AI-Climate-Risk-Assistant"
   }
 ];
 
