@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hemanth Routhu | Data Analyst</title>
+  <meta name="description" content="Portfolio of Hemanth Routhu, Data Analyst skilled in SQL, Python, Power BI and experimentation analytics." />
+
+  <meta property="og:title" content="Hemanth Routhu | Data Analyst" />
+  <meta property="og:description" content="Data Analyst skilled in SQL, Python, Power BI and experimentation analytics." />
+  <meta property="og:image" content="https://hemanthrouth26.github.io/photo.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%237c5cff'/><text x='50' y='66' font-size='50' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>HR</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+</head>
+<body id="top">
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="bg-orbs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">HR<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#insights">Insights</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">☀️</button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-text reveal">
+          <span class="eyebrow"><span class="dot"></span> Open to Data Analyst roles</span>
+          <h1>Hi, I'm <span class="gradient-text">Hemanth Routhu</span></h1>
+          <p class="typed-line">I turn messy data into <span id="typed"></span><span class="cursor">|</span></p>
+          <p class="lede">
+            B.Tech in Computer Science &amp; Data Science (2026). I work across SQL, Python, Power BI and
+            experimentation analytics, from raw clickstreams to decisions a product team can act on.
+          </p>
+          <div class="cta">
+            <a href="#projects" class="btn btn-primary">View Projects →</a>
+            <a href="resume.pdf" class="btn btn-ghost" download>Download Resume</a>
+          </div>
+          <div class="socials">
+            <a href="https://linkedin.com/in/hemanth-routh26" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/Hemanthrouth26" target="_blank" rel="noopener">GitHub</a>
+            <a href="mailto:hemanthrouth26@gmail.com">Email</a>
+          </div>
+        </div>
+
+        <div class="glass hero-card reveal">
+          <div class="card-head">
+            <span>Key results</span>
+            <span class="mono">from my projects</span>
+          </div>
+          <div class="kpi">
+            <div class="kpi-row"><span>View → Cart</span><strong>6.20%</strong></div>
+            <div class="kpi-bar"><i style="--w:6.2%"></i></div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-row"><span>Cart → Purchase</span><strong>50.45%</strong></div>
+            <div class="kpi-bar"><i style="--w:50.45%"></i></div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-row"><span>D7 Retention</span><strong>6.38%</strong></div>
+            <div class="kpi-bar"><i style="--w:6.38%"></i></div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-row"><span>Smartphones Cart → Purchase</span><strong>55.24%</strong></div>
+            <div class="kpi-bar"><i style="--w:55.24%"></i></div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-row"><span>Superstore Profit Margin</span><strong>12.47%</strong></div>
+            <div class="kpi-bar"><i style="--w:12.47%"></i></div>
+          </div>
+          <p class="card-foot">Bars are drawn to scale.</p>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="glass stat reveal">
+          <strong data-count="42.4" data-decimals="1">0</strong>
+          <span>M-row clickstream analyzed</span>
+        </div>
+        <div class="glass stat reveal">
+          <strong data-count="294.5" data-decimals="1">0</strong>
+          <span>K A/B test records reviewed</span>
+        </div>
+        <div class="glass stat reveal">
+          <strong data-count="0.48" data-decimals="2">0</strong>
+          <span>day MAE on delivery-time model</span>
+        </div>
+        <div class="glass stat reveal">
+          <strong data-count="4" data-decimals="0">0</strong>
+          <span>Internships completed</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <div class="container about-grid">
+      <div class="about-text reveal">
+        <div class="about-photo">
+          <img src="photo.jpg" alt="Hemanth Routhu, Data Analyst" loading="lazy" />
+        </div>
+        <span class="section-label">01 / About</span>
+        <h2 class="about-title">Analytics with a <span class="gradient-text">product mindset</span></h2>
+        <p>
+          Data Analyst with a B.Tech in Computer Science &amp; Data Science (2026), skilled in SQL, Python,
+          Power BI and Excel across end-to-end analytics projects and four internships.
+        </p>
+        <p>
+          My focus is product analytics: funnels, retention cohorts, A/B experiments and dashboards that turn
+          raw data into clear product and operational decisions. I care about getting the numbers right, including
+          saying "no lift" when that's what the data shows.
+        </p>
+      </div>
+
+      <div class="info-list">
+        <div class="glass info-card reveal">
+          <div class="info-icon">📍</div>
+          <div><h4>Based in Hyderabad, India</h4><p>Open to remote and on-site roles.</p></div>
+        </div>
+        <div class="glass info-card reveal">
+          <div class="info-icon">🎓</div>
+          <div><h4>B.Tech, CSE (Data Science)</h4><p>CMR Institute of Technology (JNTUH) · CGPA 8.20 · 2026</p></div>
+        </div>
+        <div class="glass info-card reveal">
+          <div class="info-icon">🎯</div>
+          <div><h4>Core focus</h4><p>Product analytics, A/B experimentation, BI dashboards, predictive modeling.</p></div>
+        </div>
+        <div class="glass info-card reveal">
+          <div class="info-icon">🏆</div>
+          <div><h4>1st Place, Front-End Hackathon</h4><p>BITS Pilani, Hyderabad</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-label">02 / Skills</span>
+        <h2>My <span class="gradient-text">toolkit</span></h2>
+        <p>The tools I reach for to go from raw data to decisions.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="glass skill-card reveal">
+          <h3>⌨️ Programming &amp; Querying</h3>
+          <div class="tags">
+            <span>SQL</span><span>CTEs</span><span>Window Functions</span><span>Cohort Joins</span>
+            <span>MySQL</span><span>Python</span><span>Pandas</span><span>NumPy</span>
+          </div>
+        </div>
+        <div class="glass skill-card reveal">
+          <h3>📊 BI &amp; Visualization</h3>
+          <div class="tags">
+            <span>Power BI</span><span>DAX</span><span>Power Query</span><span>Data Modeling</span>
+            <span>Tableau</span><span>Excel</span><span>XLOOKUP</span><span>Pivot Tables</span>
+            <span>Matplotlib</span><span>Seaborn</span>
+          </div>
+        </div>
+        <div class="glass skill-card reveal">
+          <h3>🧪 Analytics &amp; Experimentation</h3>
+          <div class="tags">
+            <span>Funnel Analysis</span><span>Retention Cohorts</span><span>A/B Testing</span>
+            <span>SRM Checks</span><span>Z-Tests</span><span>Power Analysis</span>
+            <span>EDA</span><span>Hypothesis Testing</span><span>SciPy</span><span>Statsmodels</span>
+          </div>
+        </div>
+        <div class="glass skill-card reveal">
+          <h3>🤖 Machine Learning &amp; Tools</h3>
+          <div class="tags">
+            <span>Scikit-learn</span><span>Regression</span><span>Classification</span><span>Random Forest</span>
+            <span>MAE / RMSE / R²</span><span>Git</span><span>GitHub</span><span>Jupyter</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-label">03 / Projects</span>
+        <h2>Selected <span class="gradient-text">work</span></h2>
+        <p>Click any project to open the full case study.</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="sql">SQL</button>
+        <button class="filter-btn" data-filter="python">Python</button>
+        <button class="filter-btn" data-filter="powerbi">Power BI</button>
+        <button class="filter-btn" data-filter="ml">ML</button>
+        <button class="filter-btn" data-filter="experiments">Experimentation</button>
+      </div>
+
+      <div class="project-grid" id="projectGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ INSIGHTS ============ -->
+  <section id="insights">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-label">04 / Insights</span>
+        <h2>Under the <span class="gradient-text">hood</span></h2>
+        <p>Some of the numbers behind the projects, visualized.</p>
+      </div>
+
+      <div class="insights-grid">
+        <div class="glass chart-card reveal">
+          <h3>Profit margin: overall vs. Furniture</h3>
+          <p>Furniture's weak margin, linked to heavier discounting in the Superstore data.</p>
+          <div class="chart-wrap"><canvas id="marginChart"></canvas></div>
+        </div>
+
+        <div class="glass chart-card reveal">
+          <h3>Suspicious-activity detection: macro F1</h3>
+          <p>Matched-baseline re-test over 20 splits. FFT features gave no lift on raw features.</p>
+          <div class="chart-wrap"><canvas id="f1Chart"></canvas></div>
+        </div>
+
+        <div class="glass callout reveal">
+          <div class="big gradient-text">p = 0.19</div>
+          <div>
+            <h3>A/B test verdict: hold the rollout</h3>
+            <p>
+              On a public A/B dataset (294.5K records), I removed 3,893 group/page mismatches and flagged 1,895
+              users with conflicting group labels. The SRM check passed (p = 0.99). The two-proportion Z-test
+              showed a −0.16 pp lift with a 95% CI of [−0.39, +0.08]. That isn't significant, so I recommended
+              holding rollout. The power analysis puts the requirement at ~17.2K users per group to detect +1 pp.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-label">05 / Experience</span>
+        <h2>Where I've <span class="gradient-text">worked</span></h2>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="glass tl-card">
+            <div class="tl-meta"><span>Jul 2026 – Aug 2026</span></div>
+            <h3>Logistics Data Analyst Intern</h3>
+            <h4>YuvaIntern</h4>
+            <ul>
+              <li>Cleaned and explored 2,400+ simulated shipment records in Python (Pandas, NumPy) to isolate delivery delays and route bottlenecks.</li>
+              <li>Built visual performance reports on transit efficiency.</li>
+              <li>Trained a Random Forest Regressor (Scikit-learn) to predict delivery times: 0.48-day MAE, evaluated with RMSE and R².</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="glass tl-card">
+            <div class="tl-meta"><span>Dec 2025 – Jan 2026</span></div>
+            <h3>AI for Sustainability Virtual Intern</h3>
+            <h4>1M1B · AICTE · IBM SkillsBuild</h4>
+            <ul>
+              <li>Built a RAG-based AI Climate Risk Assistant to query environmental datasets and surface sustainability metrics aligned with UN SDGs.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="glass tl-card">
+            <div class="tl-meta"><span>Aug 2025 – Sep 2025</span></div>
+            <h3>Data Science Intern</h3>
+            <h4>Cognifyz Technologies</h4>
+            <ul>
+              <li>Analyzed 9,551 restaurant records in Python; the table-booking rating gap shrank from 0.88 to 0.17 points after excluding unrated restaurants.</li>
+              <li>Compared three regression models for rating prediction; Random Forest performed best (R² 0.54, MAE 0.28 on a 20% test set).</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="glass tl-card">
+            <div class="tl-meta"><span>Jun 2024 – Jul 2024</span></div>
+            <h3>Python Intern</h3>
+            <h4>Triad Techno Services</h4>
+            <ul>
+              <li>Automated Python scripts to validate and format structured CSV datasets, eliminating recurring manual preprocessing.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="edu-grid">
+        <div class="glass achv reveal">
+          <div class="emoji">🎓</div>
+          <h4>B.Tech, CSE &amp; Data Science</h4>
+          <p>CMR Institute of Technology, Hyderabad (JNTUH) · CGPA 8.20 · 2026</p>
+        </div>
+        <div class="glass achv reveal">
+          <div class="emoji">📘</div>
+          <h4>Intermediate &amp; Secondary</h4>
+          <p>SPR Junior College (TSBIE), CGPA 8.85 · St. Mary's High School (BSET), CGPA 10 · 2022 / 2020</p>
+        </div>
+      </div>
+
+      <div class="section-head reveal" style="margin-top:80px">
+        <span class="section-label">06 / Certifications</span>
+        <h2>Certifications &amp; <span class="gradient-text">achievements</span></h2>
+      </div>
+      <div class="achv-grid">
+        <div class="glass achv reveal">
+          <div class="emoji">🥇</div>
+          <h4>1st Place, Front-End Development Hackathon</h4>
+          <p>BITS Pilani, Hyderabad</p>
+        </div>
+        <div class="glass achv reveal">
+          <div class="emoji">📈</div>
+          <h4>Power BI &amp; Business Intelligence</h4>
+          <p>PrepInsta</p>
+        </div>
+        <div class="glass achv reveal">
+          <div class="emoji">🗄️</div>
+          <h4>Advanced Relational Database &amp; SQL</h4>
+          <p>Coursera</p>
+        </div>
+        <div class="glass achv reveal">
+          <div class="emoji">🔍</div>
+          <h4>Data Analytics &amp; Visualization Simulations</h4>
+          <p>Deloitte · Forage</p>
+        </div>
+        <div class="glass achv reveal">
+          <div class="emoji">🤝</div>
+          <h4>Salesforce AI Agent Developer Track</h4>
+          <p>SmartBridge</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <span class="section-label">07 / Contact</span>
+        <h2 class="contact-title">Let's build something <span class="gradient-text">data-driven</span></h2>
+        <p>Have a role, a project or a question about a dataset? My inbox is open.</p>
+        <div class="contact-links">
+          <a class="glass" href="mailto:hemanthrouth26@gmail.com"><span>Email</span><span class="mono">hemanthrouth26@gmail.com</span></a>
+          <a class="glass" href="tel:+916309395002"><span>Phone</span><span class="mono">+91 6309395002</span></a>
+          <a class="glass" href="https://linkedin.com/in/hemanth-routh26" target="_blank" rel="noopener"><span>LinkedIn</span><span class="mono">hemanth-routh26</span></a>
+          <a class="glass" href="https://github.com/Hemanthrouth26" target="_blank" rel="noopener"><span>GitHub</span><span class="mono">Hemanthrouth26</span></a>
+        </div>
+      </div>
+
+      <form class="glass contact-form reveal" id="contactForm">
+        <label>Name
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+        <label>Email
+          <input type="email" name="email" placeholder="you@company.com" required />
+        </label>
+        <label>Message
+          <textarea name="message" placeholder="Tell me about the role or project…" required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary">Send Message →</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <span>© 2026 Hemanth Routhu. Built with HTML, CSS &amp; JavaScript.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- ============ PROJECT MODAL ============ -->
+  <dialog id="projectModal">
+    <div class="modal-inner">
+      <button class="icon-btn modal-close" aria-label="Close">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
