@@ -217,6 +217,7 @@ document.querySelectorAll(".filter-btn").forEach(btn => {
     renderProjects(btn.dataset.filter);
   });
 });
+renderProjects("all");
 
 /* ============ PROJECT MODAL ============ */
 grid.addEventListener("click", (e) => {
